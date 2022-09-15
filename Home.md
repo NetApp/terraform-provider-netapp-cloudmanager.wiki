@@ -14,7 +14,7 @@ For instance, in variables.tf
 ```
 variable "cvo_svm_admin_password" {
   type      = string
-  sensitive = true
+  sensitive = true                 // NOTE: requires Terraform 0.14 or above
 }
 ```
 access the variable in other .tf files as
