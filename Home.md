@@ -22,7 +22,7 @@ and then
 
 either
 ```
-export TV_VARS_cvo_admin_password=my_password
+export TF_VAR_cvo_admin_password=my_password
 ```
 
 or use a protected .tfvars file with
