@@ -17,8 +17,12 @@ variable "cvo_svm_admin_password" {
   sensitive = true
 }
 ```
+access the variable in other .tf files as
+```
+svm_password = var.cvo_svm_admin_password
+```
 
-and then 
+and then initialize the value with
 
 either
 ```
