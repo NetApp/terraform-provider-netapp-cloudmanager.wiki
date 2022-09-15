@@ -12,7 +12,7 @@ In a nutshell
 
 For instance, in variables.tf
 ```
-variable "cvo_admin_password" {
+variable "cvo_svm_admin_password" {
   type      = string
   sensitive = true
 }
@@ -22,10 +22,10 @@ and then
 
 either
 ```
-export TF_VAR_cvo_admin_password=my_password
+export TF_VAR_cvo_svm_admin_password=my_password
 ```
 
 or use a protected .tfvars file with
 ```
-cvo_admin_password = "my_password"
+cvo_svm_admin_password = "my_password"
 ```
